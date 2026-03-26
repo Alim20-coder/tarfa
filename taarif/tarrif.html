@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طرفة للأبواب والنوافذ الأوتوماتيكية | من نحن</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../Styles/styles.css">
+    <style>
+        /* تعريف الألوان الأساسية للمشروع */
+        :root {
+            --tarfa-black: #0a0a0a; /* أسود غامق جداً للفخامة */
+            --tarfa-gold: #FFD700;  /* ذهبي/أصفر ساطع */
+            --tarfa-dark-gray: #1a1a1a; /* رمادي غامق للخلفيات الثانوية */
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--tarfa-black);
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* تنسيقات عامة للنصوص */
+        .text-gold { color: var(--tarfa-gold) !important; }
+        .bg-tarfa-dark { background-color: var(--tarfa-dark-gray) !important; }
+        
+        /* تأثير التسطير الأصفر تحت العناوين */
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 80px;
+            height: 4px;
+            background-color: var(--tarfa-gold);
+            border-radius: 2px;
+        }
+        .section-title.text-center::after {
+            right: 50%;
+            transform: translateX(50%);
+        }
+
+        /* --- قسم الهيدر (Header) --- */
+        .about-header {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), 
+                        url('../Styles/Photos/bab.jpeg') no-repeat center center;
+            background-size: cover;
+            padding: 150px 0 100px;
+            border-bottom: 2px solid var(--tarfa-gold);
+        }
+
+        /* --- قسم المميزات (Cards) --- */
+        .feature-card {
+            background-color: var(--tarfa-dark-gray);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            transition: all 0.3s ease;
+            border-radius: 15px;
+        }
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--tarfa-gold);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.1);
+        }
+        .icon-box {
+            font-size: 3rem;
+            color: var(--tarfa-gold);
+            margin-bottom: 20px;
+        }
+
+        /* --- قسم الإنجازات (Stats) --- */
+        .stat-item {
+            border-right: 3px solid var(--tarfa-gold);
+            padding-right: 20px;
+        }
+
+        /* --- الأزرار --- */
+        .btn-tarfa {
+            background-color: var(--tarfa-gold);
+            color: var(--tarfa-black);
+            font-weight: 700;
+            border-radius: 50px;
+            padding: 12px 30px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--tarfa-gold);
+        }
+        .btn-tarfa:hover {
+            background-color: transparent;
+            color: var(--tarfa-gold);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning">
+    <div class="container">
+        <!-- يمين: اسم الشركة -->
+        <a class="navbar-brand text-warning fw-bold fs-2" href="#">شركة طرفة</a>
+        
+        <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <!-- وسط: القائمة -->
+                 <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link text-warning active" href="../index.html">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../taarif/tarrif.html">تعريف بنا </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../index.html#seyana">الصيانة</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../Aqsam/aqsam.html">أقسام المنتجات</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../index.html#araa">اراء العملاء </a>
+                </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-warning" href="../index.html#brands">مصادر محركاتنا </a>
+                </li>
+            </ul>
+            
+            
+            <!-- يسار: اللوجو -->
+            <div class="logo-box border border-warning rounded-3 d-flex align-items-center justify-content-center bg-dark">
+                <img src="../Styles/Photos/logo.jpeg" alt="Logo" class="img-fluid">
+            </div>
+        </div>
+    </div>
+</nav>
+
+ 
+
+    <header class="about-header text-center">
+        <div class="container py-5">
+            <h1 class="display-3 fw-bold text-white mb-3">تعريف بنا </h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center">
+                  
+                </ol>
+            </nav>
+        </div>
+    </header>
+
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-up">
+                    <h2 class="section-title text-white">طرفة.. حيث تلتقي الفخامة بالتكنولوجيا</h2>
+                    <p class="lead text-gold fw-semibold">نحن لسنا مجرد شركة أبواب ونوافذ، نحن نرسم معالم المستقبل لبيتك ومنشأتك.</p>
+                    <p class="text-light opacity-75 lh-lg">
+                        في "طرفة"، نؤمن أن المدخل ليس مجرد عبور، بل هو الانطباع الأول وأمانك الحقيقي. تأسست شركتنا برؤية واضحة: تقديم حلول أوتوماتيكية متكاملة للأبواب والنوافذ تجمع بين أعلى معايير الأمان العالمية، وأحدث التكنولوجيات الذكية، وبين التصميم العصري الذي يضيف لمسة جمالية راقية. نحن هنا لنمنحك الراحة التي تستحقها بضغطة زر.
+                    </p>
+                    <div class="mt-4 row g-3 text-center">
+                        <div class="col-6 col-md-4">
+                            <div class="p-3 border border-secondary rounded stat-item">
+                                <h3 class="text-gold fw-bold">+15</h3>
+                                <p class="text-white mb-0 small">عاماً من الخبرة</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4">
+                            <div class="p-3 border border-secondary rounded stat-item">
+                                <h3 class="text-gold fw-bold">+500</h3>
+                                <p class="text-white mb-0 small">مشروع ناجح</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="position-relative">
+                        <img src="../Styles/Photos/bar.jpeg" alt="أبواب أوتوماتيكية حديثة" class="img-fluid rounded-3 shadow-lg border border-secondary">
+                        <div class="position-absolute bottom-0 start-0 bg-tarfa-gold p-3 rounded-end m-3 shadow">
+                            <i class="bi bi-shield-check fs-1 text-black"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-tarfa-dark">
+        <div class="container">
+            <div class="text-center mb-5 pb-3">
+                <h2 class="section-title text-center text-white d-inline-block">لماذا يثق بنا العملاء؟</h2>
+                <p class="text-light opacity-75 max-w-600 mx-auto">نلتزم بالتميز في كل تفصيلة، من الفكرة وحتى التركيب والصيانة.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card feature-card h-100 p-4 text-center">
+                        <div class="card-body">
+                            <div class="icon-box">
+                                <i class="bi bi-cpu"></i>
+                            </div>
+                            <h4 class="card-title text-white fw-bold mb-3">تكنولوجيا ذكية</h4>
+                            <p class="card-text text-light opacity-75 small lh-base">أنظمة أوتوماتيكية متطورة قابلة للدمج مع أنظمة المنازل الذكية، للتحكم الكامل عبر الهاتف من أي مكان.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card h-100 p-4 text-center">
+                        <div class="card-body">
+                            <div class="icon-box">
+                                <i class="bi bi-gem"></i>
+                            </div>
+                            <h4 class="card-title text-white fw-bold mb-3">جودة وفخامة</h4>
+                            <p class="card-text text-light opacity-75 small lh-base">نستخدم أفضل الخامات المقاومة للعوامل الجوية مع تصاميم إيطالية وعصرية تناسب الذوق الرفيع.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card h-100 p-4 text-center">
+                        <div class="card-body">
+                            <div class="icon-box">
+                                <i class="bi bi-headset"></i>
+                            </div>
+                            <h4 class="card-title text-white fw-bold mb-3">دعم فني متواصل</h4>
+                            <p class="card-text text-light opacity-75 small lh-base">فريق متخصص للتركيب الاحترافي وخدمات صيانة ما بعد البيع السريعة والموثوقة لضمان عمل أنظمتك بدقة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 text-center">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 border border-warning rounded-5 p-5 bg-tarfa-dark shadow-lg">
+                    <h2 class="fw-bold text-white mb-3">هل أنت جاهز لتحديث مدخلك؟</h2>
+                    <p class="text-light opacity-75 mb-4 lh-lg">
+                        اجعل حياتك أسهل وأكثر أماناً مع حلول "طرفة". تواصل معنا اليوم للحصول على استشارة مجانية واكتشف كيف يمكننا تحويل بيتك أو منشأتك إلى تحفة تكنولوجية.
+                    </p>
+<a href="tel:+966581986848" class="btn btn-tarfa btn-lg px-5">
+    <i class="bi bi-telephone-fill me-2"></i> طلب استشارة مجانية
+</a>                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-black border-top border-secondary mt-5">
+        <div class="container text-center text-secondary small">
+            <p class="mb-0">&copy; 2026 طرفة للأبواب والنوافذ الأوتوماتيكية. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

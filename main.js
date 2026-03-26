@@ -1,0 +1,5 @@
+//  two logic 
+
+
+
+// Three Logic 

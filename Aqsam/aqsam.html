@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجات طرفة | الأبواب والأنظمة الأوتوماتيكية</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../Styles/styles.css">
+    <style>
+        :root {
+            --main-black: #0a0a0a;
+            --tarfa-yellow: #FFD700;
+            --dark-card: #161616;
+            --text-gray: #b0b0b0;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--main-black);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Header Section */
+        .page-header {
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), 
+                        url('https://images.pexels.com/photos/101808/pexels-photo-101808.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0 60px;
+            border-bottom: 3px solid var(--tarfa-yellow);
+        }
+
+        /* Section Titles */
+        .section-category {
+            position: relative;
+            padding-right: 20px;
+            margin-bottom: 40px;
+            border-right: 5px solid var(--tarfa-yellow);
+        }
+
+        /* Product Card Styles */
+        .product-card {
+            background: var(--dark-card);
+            border: 1px solid #222;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--tarfa-yellow);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.15);
+        }
+
+        .img-container {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-title {
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .product-en-title {
+            color: var(--tarfa-yellow);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .btn-details {
+            background: transparent;
+            color: var(--tarfa-yellow);
+            border: 1px solid var(--tarfa-yellow);
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .btn-details:hover {
+            background: var(--tarfa-yellow);
+            color: #000;
+        }
+
+        /* Badge for Categories */
+        .cat-badge {
+            background-color: var(--tarfa-yellow);
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* Navigation */
+        .navbar {
+            background-color: rgba(0,0,0,0.9) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+     <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning">
+    <div class="container">
+        <!-- يمين: اسم الشركة -->
+        <a class="navbar-brand text-warning fw-bold fs-2" href="#">شركة طرفة</a>
+        
+        <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <!-- وسط: القائمة -->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link text-warning active" href="#">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../taarif/tarrif.html">تعريف بنا </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../index.html#seyana">الصيانة</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../Aqsam/aqsam.html">أقسام المنتجات</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../index.html#araa">اراء العملاء </a>
+                </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-warning" href="../index.html#brands">مصادر محركاتنا </a>
+                </li>
+            </ul>
+            
+            
+            <!-- يسار: اللوجو -->
+            <div class="logo-box border border-warning rounded-3 d-flex align-items-center justify-content-center bg-dark">
+                <img src="../Styles/Photos/logo.jpeg" alt="Logo" class="img-fluid">
+            </div>
+        </div>
+    </div>
+</nav>
+
+   
+
+<section class="py-5 mt-4">
+    <div class="container">
+        <div class="section-category">
+            <h2 class="fw-bold">قسم الأبواب</h2>
+            <p class="text-secondary">حلول مخصصة للمنشآت التجارية والصناعية والسكنية</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/role.jpeg" alt="أبواب الرول" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">أبواب الرول</h3>
+                        <span class="product-en-title">Roll Up Doors</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/bab.jpeg" alt="الباب الشتر" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">أبواب الشتر والجريل</h3>
+                        <span class="product-en-title">Shutter & Grill Doors</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/american mac.jpeg" alt="الباب المقطعي الامريكي" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">الأبواب المقطعية (الأمريكي)</h3>
+                        <span class="product-en-title">Sectional Doors</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/fastact.jpeg" alt="أبواب سريعة" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">الأبواب السريعة</h3>
+                        <span class="product-en-title">Fast Action Doors</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-tarfa-dark" style="background-color: #0f0f0f;">
+    <div class="container">
+        <div class="section-category">
+            <h2 class="fw-bold">قسم الأجهزة والأنظمة</h2>
+            <p class="text-secondary">أنظمة التحكم والوصول الذكية والأمنية</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/cloud.jpeg" alt="السحاب" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">السحابات الأوتوماتيكية</h3>
+                        <span class="product-en-title">Sliding Gate Motors</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/arms.jpeg" alt="الأذرعة" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">الأذرعة الأوتوماتيكية</h3>
+                        <span class="product-en-title">Swing Gate Motors</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/bar.jpeg" alt="البارير" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">حواجز البارير</h3>
+                        <span class="product-en-title">Barrier Gates</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/roadblocker.jpeg" alt="حاجز طريق" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">المصدات الأمنية</h3>
+                        <span class="product-en-title">Road Blockers</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/shwkat.jpeg" alt="شوكات أرضية" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">الشوكيات الأرضية</h3>
+                        <span class="product-en-title">Tire Crushers</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/wshutter.jpeg" alt="نوافذ إغلاق أوتوماتيكية" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">النوافذ الأوتوماتيكية</h3>
+                        <span class="product-en-title">Window Shutters</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/unip.jpeg" alt="يونى بارك" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">حواجز المواقف الكهربائية</h3>
+                        <span class="product-en-title">Unipark Systems</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="../Styles/Photos/mzala.jpeg" alt="مظلة كهربائية" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">المظلات الأوتوماتيكية</h3>
+                        <span class="product-en-title">Automatic Awnings</span>
+                        <a href="https://wa.me/966581986848" class="btn btn-details">استفسر الآن</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="py-5 border-top border-secondary mt-5">
+        <div class="container text-center">
+            <p class="mb-2">تواصل معنا للاستفسار عن أي منتج:</p>
+            <a href="tel:+966581986848" class="text-warning fs-4 fw-bold text-decoration-none">+966 581 986 848</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

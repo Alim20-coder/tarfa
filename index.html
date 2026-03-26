@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="./Styles/styles.css">
+    <title>Tarfah</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning">
+    <div class="container">
+        <!-- يمين: اسم الشركة -->
+        <a class="navbar-brand text-warning fw-bold fs-2" href="#">شركة طرفة</a>
+        
+        <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <!-- وسط: القائمة -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link text-warning active" href="#">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="./taarif/tarrif.html">تعريف بنا </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="#seyana">الصيانة</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="./Aqsam/aqsam.html">أقسام المنتجات</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="#araa">اراء العملاء </a>
+                </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-warning" href="#brands">مصادر محركاتنا </a>
+                </li>
+            </ul>
+            
+            <!-- يسار: اللوجو -->
+            <div class="logo-box border border-warning rounded-3 d-flex align-items-center justify-content-center bg-dark">
+                <img src="./Styles/Photos/logo.jpeg" alt="Logo" class="img-fluid">
+            </div>
+        </div>
+    </div>
+</nav>
+ <!--------------------------nav end-------------------------->
+       <section class="hero-section" id="hero">
+        <div class="hero-bg"></div>
+        <div class="overlay-layer"></div>
+        
+        <div class="content-layer">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 col-md-12">
+                        <i class="fas fa-door-open yellow-text mb-4" style="font-size: 60px;"></i>
+                        
+                        <h1 class="display-3 fw-bold mb-3">
+                            شركة <span class="yellow-text">طرفة</span>
+                        </h1>
+                        <h2 class="h2 mb-4">
+                            للأبواب الأوتوماتيكية <span class="yellow-text">والنوافذ</span>
+                        </h2>
+                        
+                        <div class="yellow-line mx-auto mb-5"></div>
+                        
+                        <div class="company-description">
+                            <p class="lead mb-4">
+                                في <span class="yellow-text fw-bold">طرفة</span>، نؤمن بأن التكنولوجيا ليست مجرد رفاهية، بل هي جزء أساسي من الحياة العصرية. 
+                                نقدم لكم أحدث الحلول في عالم <span class="yellow-text">الأبواب الأوتوماتيكية والنوافذ الذكية</span>، 
+                                حيث يجتمع الابتكار مع الأناقة والجودة العالية.
+                            </p>
+                            
+                            <p class="mb-4">
+                                بخبرة الأعوام ونحن نضع بصمتنا في السوق ، نقدم لعملائنا الكرام 
+                                <span class="yellow-text">أعلى معايير الأمان والجودة</span> مع لمسات فنية راقية تضاهي أحدث الموديلات العالمية. 
+                                نماذجنا مصممة خصيصاً لتلبي احتياجات المنشآت التجارية والفنادق والمستشفيات والمنازل الفاخرة.
+                            </p>
+                            
+                            <div class="row g-4 mt-4 mb-5">
+                                <div class="col-md-4">
+                                    <div class="p-4 rounded-3 bg-dark bg-opacity-50 border border-warning">
+                                        <i class="fas fa-microchip yellow-text mb-3" style="font-size: 32px;"></i>
+                                        <h5 class="fw-bold text-warning">تكنولوجيا متطورة</h5>
+                                        <p class="small text-white-50">أنظمة تحكم ذكية بأحدث التقنيات العالمية</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="p-4 rounded-3 bg-dark bg-opacity-50 border border-warning">
+                                        <i class="fas fa-shield-alt yellow-text mb-3" style="font-size: 32px;"></i>
+                                        <h5 class="fw-bold text-warning">أمان وجودة</h5>
+                                        <p class="small text-white-50">معايير أمان عالية وأفضل الخامات المستوردة</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="p-4 rounded-3 bg-dark bg-opacity-50 border border-warning">
+                                        <i class="fas fa-headset yellow-text mb-3" style="font-size: 32px;"></i>
+                                        <h5 class="fw-bold text-warning">دعم فني</h5>
+                                        <p class="small text-white-50">خدمة ما بعد البيع وصيانة دورية على أعلى مستوى</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+<a href="tel:+966581986848" class="btn btn-yellow">
+    تواصل معنا <i class="fas fa-phone-alt me-2"></i>
+</a>                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- -------------------------hero end------------------------>
+    <section id="second"><div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner border border-warning rounded-3 overflow-hidden">
+        <div class="carousel-item active bg-black">
+            <img src="./Styles/Photos/bab.jpeg" class="d-block w-100" style="height: 500px;  object-fit: cover;"  alt="...">
+        </div>
+      <div class="carousel-item active bg-black">
+            <img src="./Styles/Photos/role.jpeg" class="d-block w-100" style="height: 500px;  object-fit: cover;"  alt="...">
+        </div>
+          <div class="carousel-item bg-black">
+            <img src="./Styles/Photos/bar.jpeg" class="d-block w-100" style="height: 500px; object-fit: cover;" alt="...">
+        </div>
+    </div>
+    
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-warning rounded-circle p-3 border border-warning" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-warning rounded-circle p-3 border border-warning" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div></section>
+
+
+
+<!-- -------------------------two end------------------------>
+
+
+<section id="seyana" class="py-5" style="background-color: #121212; color: #fff;">
+    <div class="container">
+        
+        <div class="text-center mb-5">
+            <h6 class="text-warning text-uppercase fw-bold" style="letter-spacing: 2px;">خدماتنا المتكاملة</h6>
+            <h2 class="display-5 fw-bold mb-3">مركز صيانة <span class="text-warning">طرفة</span> المعتمد</h2>
+            <p class="lead text-secondary mx-auto" style="max-width: 700px;">
+                لا تتوقف أعمالك أبداً.. نوفر حلول صيانة فورية ودورية لجميع أنواع الأبواب والأنظمة الأتوماتيكية بأيدي خبراء.
+            </p>
+            <div class="mx-auto bg-warning" style="height: 4px; width: 80px; border-radius: 2px;"></div>
+        </div>
+
+        <div class="row g-4 align-items-center">
+            
+            <div class="col-lg-5">
+                <div class="p-4 rounded-4" style="background-color: #1a1a1a; border-left: 5px solid #ffc107;">
+                    <h3 class="h4 fw-bold mb-4">لماذا تختار صيانة طرفة؟</h3>
+                    
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="bg-warning text-dark p-2 rounded-3 me-3">
+                            <i class="bi bi-tools fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1">قطع غيار أصلية</h5>
+                            <p class="text-secondary small">نستخدم قطع الغيار الأصلية لضمان كفاءة تشغيل المحركات والأنظمة لأطول فترة ممكنة.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="bg-warning text-dark p-2 rounded-3 me-3">
+                            <i class="bi bi-lightning-fill fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1">استجابة سريعة</h5>
+                            <p class="text-secondary small">فريقنا جاهز للتحرك الفوري لإصلاح أعطال الأبواب السريعة والشتر لضمان أمن منشأتك.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start">
+                        <div class="bg-warning text-dark p-2 rounded-3 me-3">
+                            <i class="bi bi-shield-check fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1">عقود صيانة دورية</h5>
+                            <p class="text-secondary small">نوفر عقوداً سنوية للمنشآت والمجمعات لضمان فحص المصدات والحواجز بانتظام.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="card bg-transparent border-secondary h-100 py-3 text-center">
+                            <div class="card-body">
+                                <i class="bi bi-gear-wide-connected text-warning display-6 mb-3"></i>
+                                <h6 class="fw-bold">صيانة المحركات</h6>
+                                <p class="small text-secondary">إصلاح وبرمجة سحابات وأذرعة البوابات.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card bg-transparent border-secondary h-100 py-3 text-center">
+                            <div class="card-body">
+                                <i class="bi bi-door-open text-warning display-6 mb-3"></i>
+                                <h6 class="fw-bold">تعديل المسارات</h6>
+                                <p class="small text-secondary">وزن وصيانة أبواب الرول والشتر المائلة.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card bg-transparent border-secondary h-100 py-3 text-center">
+                            <div class="card-body">
+                                <i class="bi bi-broadcast text-warning display-6 mb-3"></i>
+                                <h6 class="fw-bold">الأنظمة الأمنية</h6>
+                                <p class="small text-secondary">صيانة المصدات، الشوكيات، والبارير.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card bg-transparent border-secondary h-100 py-3 text-center">
+                            <div class="card-body">
+                                <i class="bi bi-remote-control text-warning display-6 mb-3"></i>
+                                <h6 class="fw-bold">البرمجة والتحكم</h6>
+                                <p class="small text-secondary">تحديث أنظمة الريموت والتحكم الذكي.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mt-5 p-4 rounded-4 text-center" style="background: linear-gradient(90deg, #ffc107 0%, #ffdb4d 100%); color: #000;">
+            <h4 class="fw-bold mb-3">هل لديك عطل مفاجئ؟ لا تقلق</h4>
+            <p class="mb-4 fw-medium">تواصل مع قسم الصيانة الفورية في "طرفة" الآن عبر الواتساب أو الإتصال المباشر</p>
+            <a href="tel:0581986848" class="btn btn-dark btn-lg px-5 fw-bold rounded-pill">
+                <i class="bi bi-telephone-outbound-fill me-2"></i> اطلب الصيانة: 0581986848
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- -------------------------three end------------------------>
+ <section id="araa" class="py-5" style="background-color: #000; color: #fff;">
+    <div class="container">
+        
+        <div class="text-center mb-5">
+            <h6 class="text-warning text-uppercase fw-bold" style="letter-spacing: 2px;">ثقة عملائنا</h6>
+            <h2 class="display-6 fw-bold mb-3 text-white">ماذا قالوا عن <span class="text-warning">طرفة</span></h2>
+            <div class="mx-auto bg-warning" style="height: 3px; width: 60px;"></div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="testimonial-card p-4 rounded-4 h-100 position-relative" style="background-color: #161616; border: 1px solid #333;">
+                    <div class="quote-icon position-absolute top-0 end-0 p-3 opacity-25">
+                        <i class="bi bi-quote text-warning display-4"></i>
+                    </div>
+                    <div class="mb-3 text-warning">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="mb-4 text-secondary italic">"تعاملت مع طرفة لتركيب أبواب الشتر لمستودعاتنا، دقة في المواعيد واحترافية عالية في التركيب."</p>
+                    <div class="d-flex align-items-center">
+                        <div class="ms-0">
+                            <h6 class="mb-0 fw-bold">المهندس أحمد العتيبي</h6>
+                            <small class="text-warning">الرياض</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="testimonial-card p-4 rounded-4 h-100 position-relative" style="background-color: #161616; border: 1px solid #333;">
+                    <div class="quote-icon position-absolute top-0 end-0 p-3 opacity-25">
+                        <i class="bi bi-quote text-warning display-4"></i>
+                    </div>
+                    <div class="mb-3 text-warning">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="mb-4 text-secondary">"خدمة الصيانة لديهم سريعة جداً، أصلحوا عطل المصدات الأمنية في وقت قياسي وبقطع غيار أصلية."</p>
+                    <div class="d-flex align-items-center">
+                        <div class="ms-0">
+                            <h6 class="mb-0 fw-bold">مؤسسة الحلول الذكية</h6>
+                            <small class="text-warning">جدة</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="testimonial-card p-4 rounded-4 h-100 position-relative" style="background-color: #161616; border: 1px solid #333;">
+                    <div class="quote-icon position-absolute top-0 end-0 p-3 opacity-25">
+                        <i class="bi bi-quote text-warning display-4"></i>
+                    </div>
+                    <div class="mb-3 text-warning">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="mb-4 text-secondary">"أفضل خيار للأنظمة الأتوماتيكية، سهولة في التواصل وسرعة في التنفيذ أون لاين وبأسعار منافسة."</p>
+                    <div class="d-flex align-items-center">
+                        <div class="ms-0">
+                            <h6 class="mb-0 fw-bold">أبو فهد القحطاني</h6>
+                            <small class="text-warning">الدمام</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- four end  -->
+ <section id="brands" class="py-5" style="background-color: #121212; color: #fff;">
+    <div class="container">
+        
+        <div class="text-center mb-5">
+            <h6 class="text-warning text-uppercase fw-bold" style="letter-spacing: 2px;">الجودة أولاً</h6>
+            <h2 class="display-6 fw-bold mb-3 text-white">نعتمد أفضل المحركات العالمية</h2>
+            <p class="lead text-secondary mx-auto" style="max-width: 600px;">
+                في طرفة، نضمن لك الأداء والاعتمادية عبر تركيب محركات من كبرى الشركات العالمية الرائدة.
+            </p>
+            <div class="mx-auto bg-warning" style="height: 3px; width: 60px; border-radius: 2px;"></div>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4 justify-content-center align-items-center">
+            
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/1.jpeg"alt="BFT Automation" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src=" ./Styles/Photos/2.jpeg" alt="CAME Automation" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/3.jpeg" alt="FAAC Group" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/4.jpeg" alt="Nice Automation" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/5.jpeg" alt="Somfy" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/6.jpeg" alt="Beninca" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/7.jpeg" alt="GIBIDI" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/8.jpeg" alt="DoorHan" class="img-fluid brand-logo">
+                </div>
+            </div>
+
+            <div class="col text-center">
+                <div class="brand-item p-3 rounded-3" style="background-color: #1a1a1a; border: 1px solid #333;">
+                    <img src="./Styles/Photos/9.jpeg" alt="Genius" class="img-fluid brand-logo">
+                </div>
+            </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+ <!-- five end  -->
+  <footer class="bg-black text-white pt-5 pb-3 border-top border-warning border-3">
+    <div class="container">
+        <div class="row g-4 text-end" dir="rtl">
+            
+            <div class="col-lg-4 col-md-6">
+                <h4 class="fw-bold mb-4 text-warning italic">طرفة <span class="text-white">TARFAH</span></h4>
+                <p class="text-secondary lh-lg">
+                    الرائدون في توريد وتركيب وصيانة الأنظمة والأبواب والنوافذ الأتوماتيكية. حلول ذكية وأمان مستدام.
+                </p>
+               <div class="d-flex gap-2 mt-3">
+    <a href="https://www.facebook.com/share/1TcBk7x4H2/" class="btn btn-outline-warning btn-sm rounded-circle p-2"><i class="bi bi-facebook"></i></a>
+    <a href="https://x.com/Tarfadoor" class="btn btn-outline-warning btn-sm rounded-circle p-2"><i class="bi bi-twitter-x"></i></a>
+    <a href="https://www.instagram.com/tarfadoor?igsh=NGVsbnRvNGxvYWdz" class="btn btn-outline-warning btn-sm rounded-circle p-2"><i class="bi bi-instagram"></i></a>
+    <a href="https://www.tiktok.com/@tarfadoor?_r=1&_t=ZS-94vrRuaLy0v" class="btn btn-outline-warning btn-sm rounded-circle p-2"><i class="bi bi-tiktok"></i></a>
+    <a href="https://www.snapchat.com/add/tarfadoor?share_id=G8GFtfmSQ70&locale=ar-SA" class="btn btn-outline-warning btn-sm rounded-circle p-2" target="_blank">
+        <i class="bi bi-snapchat"></i>
+    </a>
+</div>            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-4 border-bottom border-warning pb-2 d-inline-block">روابط سريعة</h5>
+   <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link text-warning active" href="#">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="./taarif/tarrif.html">تعريف بنا </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="#seyana">الصيانة</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="./Aqsam/aqsam.html">أقسام المنتجات</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="#araa">اراء العملاء </a>
+                </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-warning" href="#brands">مصادر محركاتنا </a>
+                </li>
+            </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-4 border-bottom border-warning pb-2 d-inline-block">تخصصاتنا</h5>
+                <ul class="list-unstyled text-secondary">
+                    <li class="mb-2 small"><i class="bi bi-check2-circle text-warning me-1"></i> أبواب الرول والشتر</li>
+                    <li class="mb-2 small"><i class="bi bi-check2-circle text-warning me-1"></i> المصدات والشوكيات</li>
+                    <li class="mb-2 small"><i class="bi bi-check2-circle text-warning me-1"></i> البارير والحواجز</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-4 border-bottom border-warning pb-2 d-inline-block">اتصل بنا</h5>
+                <p class="text-secondary small mb-2"><i class="bi bi-telephone-fill text-warning ms-2"></i> 0581986848</p>
+              
+                <p class="text-secondary small"><i class="bi bi-geo-alt-fill text-warning ms-2"></i> المملكة العربية السعودية</p>
+            </div>
+        </div>
+
+<div class="container-fluid border-top border-secondary mt-5 pt-4 pb-4" style="background-color: #000;">
+    <div class="container text-center">
+        
+        <div class="mb-3">
+            <p class="text-secondary small mb-0">
+                <i class="bi bi-c-circle me-1"></i> جميع الحقوق محفوظة لعام 2026 | 
+                <span class="text-white">شركة <b class="text-warning">طرفة</b> للأنظمة الأتوماتيكية</span>
+            </p>
+        </div>
+
+        <div class="mt-3">
+            <p class="text-secondary small mb-2 opacity-75">تم التصميم والتطوير بواسطة</p>
+            <a href="https://www.facebook.com/profile.php?id=100090592885243&locale=ar_AR" 
+               class="btn btn-sm btn-outline-warning fw-bold px-4 py-1 shadow-sm" 
+               style="font-size: 0.8rem; letter-spacing: 1.5px;"
+               target="_blank">
+               GMTWEB
+            </a>
+        </div>
+
+    </div>
+</div>
+
+
+
+    </div>
+</footer>
+  <!-- footer end  -->
+   <div class="position-fixed bottom-0 end-0 m-4 d-flex flex-column gap-3" style="z-index: 1050;">
+    
+    <a href="https://wa.me/966581986848" 
+       class="btn btn-success rounded-circle d-flex align-items-center justify-content-center shadow-lg hover-zoom" 
+       style="width: 60px; height: 60px;" 
+       target="_blank">
+        <i class="bi bi-whatsapp fs-2"></i>
+    </a>
+
+    <a href="tel:0581986848" 
+       class="btn btn-warning rounded-circle d-flex align-items-center justify-content-center shadow-lg hover-zoom" 
+       style="width: 60px; height: 60px;">
+        <i class="bi bi-telephone-outbound fs-3 text-dark"></i>
+    </a>
+
+</div>
+
+<style>
+    .hover-zoom:hover {
+        transform: scale(1.15) rotate(5deg);
+        transition: transform 0.3s ease-in-out;
+    }
+    .bg-black { background-color: #000 !important; }
+</style>
+ 
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
