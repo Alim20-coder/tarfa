@@ -100,162 +100,129 @@
     </style>
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning">
+<nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning">
     <div class="container">
-        <!-- يمين: اسم الشركة -->
-        <a class="navbar-brand text-warning fw-bold fs-2" href="#">شركة طرفة</a>
-        
         <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>
         </button>
         
         <div class="collapse navbar-collapse" id="navbarNav">
-            <!-- وسط: القائمة -->
-                 <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                    <a class="nav-link text-warning active" href="../index.html">الرئيسية</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link text-warning" href="../taarif/tarrif.html">تعريف بنا </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link text-warning" href="../index.html#seyana">الصيانة</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link text-warning" href="../Aqsam/aqsam.html">أقسام المنتجات</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link text-warning" href="../index.html#araa">اراء العملاء </a>
-                </li>
-                  <li class="nav-item">
-                    <a class="nav-link text-warning" href="../index.html#brands">مصادر محركاتنا </a>
-                </li>
+            <div class="d-flex align-items-center ms-lg-3 order-lg-last mt-3 mt-lg-0">
+                <button onclick="toggleLanguage()" class="btn btn-warning fw-bold px-3 py-1 rounded-pill shadow-sm d-flex align-items-center">
+                    <i class="bi bi-translate me-2"></i> 
+                    <span data-key="lang_btn">English</span>
+                </button>
+            </div>
+
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link text-warning" href="../index.html" data-key="home">الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link text-warning active" href="../taarif/tarrif.html" data-key="about">تعريف بنا</a></li>
+                <li class="nav-item"><a class="nav-link text-warning" href="../index.html#seyana" data-key="maintenance">الصيانة</a></li>
+                <li class="nav-item"><a class="nav-link text-warning" href="../Aqsam/aqsam.html" data-key="categories">أقسام المنتجات</a></li>
+                <li class="nav-item"><a class="nav-link text-warning" href="../index.html#araa" data-key="reviews">اراء العملاء</a></li>
+                <li class="nav-item"><a class="nav-link text-warning" href="../index.html#brands" data-key="sources">مصادر محركاتنا</a></li>
             </ul>
             
-            
-            <!-- يسار: اللوجو -->
-            <div class="logo-box border border-warning rounded-3 d-flex align-items-center justify-content-center bg-dark">
+            <div class="logo-box border border-warning rounded-3 d-flex align-items-center justify-content-center bg-dark order-lg-first">
                 <img src="../Styles/Photos/logo.jpeg" alt="Logo" class="img-fluid">
             </div>
         </div>
     </div>
 </nav>
 
- 
+<header class="about-header text-center">
+    <div class="container py-5">
+        <h1 class="display-3 fw-bold text-white mb-3" data-key="about_header_title">تعريف بنا</h1>
+    </div>
+</header>
 
-    <header class="about-header text-center">
-        <div class="container py-5">
-            <h1 class="display-3 fw-bold text-white mb-3">تعريف بنا </h1>
-            <nav aria-label="breadcrumb">
-                <ol class="breadcrumb justify-content-center">
-                  
-                </ol>
-            </nav>
-        </div>
-    </header>
-
-    <section class="py-5 my-5">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6" data-aos="fade-up">
-                    <h2 class="section-title text-white">طرفة.. حيث تلتقي الفخامة بالتكنولوجيا</h2>
-                    <p class="lead text-gold fw-semibold">نحن لسنا مجرد شركة أبواب ونوافذ، نحن نرسم معالم المستقبل لبيتك ومنشأتك.</p>
-                    <p class="text-light opacity-75 lh-lg">
-                        في "طرفة"، نؤمن أن المدخل ليس مجرد عبور، بل هو الانطباع الأول وأمانك الحقيقي. تأسست شركتنا برؤية واضحة: تقديم حلول أوتوماتيكية متكاملة للأبواب والنوافذ تجمع بين أعلى معايير الأمان العالمية، وأحدث التكنولوجيات الذكية، وبين التصميم العصري الذي يضيف لمسة جمالية راقية. نحن هنا لنمنحك الراحة التي تستحقها بضغطة زر.
-                    </p>
-                    <div class="mt-4 row g-3 text-center">
-                        <div class="col-6 col-md-4">
-                            <div class="p-3 border border-secondary rounded stat-item">
-                                <h3 class="text-gold fw-bold">+15</h3>
-                                <p class="text-white mb-0 small">عاماً من الخبرة</p>
-                            </div>
-                        </div>
-                        <div class="col-6 col-md-4">
-                            <div class="p-3 border border-secondary rounded stat-item">
-                                <h3 class="text-gold fw-bold">+500</h3>
-                                <p class="text-white mb-0 small">مشروع ناجح</p>
-                            </div>
+<section class="py-5 my-5">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h2 class="section-title text-white" data-key="about_main_title">طرفة.. حيث تلتقي الفخامة بالتكنولوجيا</h2>
+                <p class="lead text-gold fw-semibold" data-key="about_lead">نحن لسنا مجرد شركة أبواب ونوافذ، نحن نرسم معالم المستقبل لبيتك ومنشأتك.</p>
+                <p class="text-light opacity-75 lh-lg" data-key="about_text">
+                    في "طرفة"، نؤمن أن المدخل ليس مجرد عبور، بل هو الانطباع الأول وأمانك الحقيقي. تأسست شركتنا برؤية واضحة: تقديم حلول أوتوماتيكية متكاملة للأبواب والنوافذ تجمع بين أعلى معايير الأمان العالمية، وأحدث التكنولوجيات الذكية، وبين التصميم العصري الذي يضيف لمسة جمالية راقية. نحن هنا لنمنحك الراحة التي تستحقها بضغطة زر.
+                </p>
+                <div class="mt-4 row g-3 text-center">
+                    <div class="col-6 col-md-4">
+                        <div class="p-3 border border-secondary rounded stat-item">
+                            <h3 class="text-gold fw-bold">+15</h3>
+                            <p class="text-white mb-0 small" data-key="stat_years">عاماً من الخبرة</p>
                         </div>
                     </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="position-relative">
-                        <img src="../Styles/Photos/bar.jpeg" alt="أبواب أوتوماتيكية حديثة" class="img-fluid rounded-3 shadow-lg border border-secondary">
-                        <div class="position-absolute bottom-0 start-0 bg-tarfa-gold p-3 rounded-end m-3 shadow">
-                            <i class="bi bi-shield-check fs-1 text-black"></i>
+                    <div class="col-6 col-md-4">
+                        <div class="p-3 border border-secondary rounded stat-item">
+                            <h3 class="text-gold fw-bold">+100</h3>
+                            <p class="text-white mb-0 small" data-key="stat_projects">مشروع ناجح</p>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section class="py-5 bg-tarfa-dark">
-        <div class="container">
-            <div class="text-center mb-5 pb-3">
-                <h2 class="section-title text-center text-white d-inline-block">لماذا يثق بنا العملاء؟</h2>
-                <p class="text-light opacity-75 max-w-600 mx-auto">نلتزم بالتميز في كل تفصيلة، من الفكرة وحتى التركيب والصيانة.</p>
-            </div>
-            
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="card feature-card h-100 p-4 text-center">
-                        <div class="card-body">
-                            <div class="icon-box">
-                                <i class="bi bi-cpu"></i>
-                            </div>
-                            <h4 class="card-title text-white fw-bold mb-3">تكنولوجيا ذكية</h4>
-                            <p class="card-text text-light opacity-75 small lh-base">أنظمة أوتوماتيكية متطورة قابلة للدمج مع أنظمة المنازل الذكية، للتحكم الكامل عبر الهاتف من أي مكان.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card feature-card h-100 p-4 text-center">
-                        <div class="card-body">
-                            <div class="icon-box">
-                                <i class="bi bi-gem"></i>
-                            </div>
-                            <h4 class="card-title text-white fw-bold mb-3">جودة وفخامة</h4>
-                            <p class="card-text text-light opacity-75 small lh-base">نستخدم أفضل الخامات المقاومة للعوامل الجوية مع تصاميم إيطالية وعصرية تناسب الذوق الرفيع.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card feature-card h-100 p-4 text-center">
-                        <div class="card-body">
-                            <div class="icon-box">
-                                <i class="bi bi-headset"></i>
-                            </div>
-                            <h4 class="card-title text-white fw-bold mb-3">دعم فني متواصل</h4>
-                            <p class="card-text text-light opacity-75 small lh-base">فريق متخصص للتركيب الاحترافي وخدمات صيانة ما بعد البيع السريعة والموثوقة لضمان عمل أنظمتك بدقة.</p>
-                        </div>
-                    </div>
+            <div class="col-lg-6">
+                <div class="position-relative">
+                    <img src="../Styles/Photos/bar.jpeg" data-key="about_img_alt" alt="أبواب أوتوماتيكية حديثة" class="img-fluid rounded-3 shadow-lg border border-secondary">
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <section class="py-5 text-center">
-        <div class="container py-4">
-            <div class="row justify-content-center">
-                <div class="col-lg-8 border border-warning rounded-5 p-5 bg-tarfa-dark shadow-lg">
-                    <h2 class="fw-bold text-white mb-3">هل أنت جاهز لتحديث مدخلك؟</h2>
-                    <p class="text-light opacity-75 mb-4 lh-lg">
-                        اجعل حياتك أسهل وأكثر أماناً مع حلول "طرفة". تواصل معنا اليوم للحصول على استشارة مجانية واكتشف كيف يمكننا تحويل بيتك أو منشأتك إلى تحفة تكنولوجية.
-                    </p>
-<a href="tel:+966581986848" class="btn btn-tarfa btn-lg px-5">
-    <i class="bi bi-telephone-fill me-2"></i> طلب استشارة مجانية
-</a>                </div>
+<section class="py-5 bg-tarfa-dark">
+    <div class="container">
+        <div class="text-center mb-5 pb-3">
+            <h2 class="section-title text-center text-white d-inline-block" data-key="why_trust_title">لماذا يثق بنا العملاء؟</h2>
+            <p class="text-light opacity-75 max-w-600 mx-auto" data-key="why_trust_subtitle">نلتزم بالتميز في كل تفصيلة، من الفكرة وحتى التركيب والصيانة.</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card feature-card h-100 p-4 text-center">
+                    <div class="card-body">
+                        <div class="icon-box"><i class="bi bi-cpu"></i></div>
+                        <h4 class="card-title text-white fw-bold mb-3" data-key="feat_tech_title">تكنولوجيا ذكية</h4>
+                        <p class="card-text text-light opacity-75 small lh-base" data-key="feat_tech_desc">أنظمة أوتوماتيكية متطورة قابلة للدمج مع أنظمة المنازل الذكية، للتحكم الكامل عبر الهاتف من أي مكان.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card feature-card h-100 p-4 text-center">
+                    <div class="card-body">
+                        <div class="icon-box"><i class="bi bi-gem"></i></div>
+                        <h4 class="card-title text-white fw-bold mb-3" data-key="feat_luxury_title">جودة وفخامة</h4>
+                        <p class="card-text text-light opacity-75 small lh-base" data-key="feat_luxury_desc">نستخدم أفضل الخامات المقاومة للعوامل الجوية مع تصاميم إيطالية وعصرية تناسب الذوق الرفيع.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card feature-card h-100 p-4 text-center">
+                    <div class="card-body">
+                        <div class="icon-box"><i class="bi bi-headset"></i></div>
+                        <h4 class="card-title text-white fw-bold mb-3" data-key="feat_support_title">دعم فني متواصل</h4>
+                        <p class="card-text text-light opacity-75 small lh-base" data-key="feat_support_desc">فريق متخصص للتركيب الاحترافي وخدمات صيانة ما بعد البيع السريعة والموثوقة لضمان عمل أنظمتك بدقة.</p>
+                    </div>
+                </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <footer class="py-4 bg-black border-top border-secondary mt-5">
-        <div class="container text-center text-secondary small">
-            <p class="mb-0">&copy; 2026 طرفة للأبواب والنوافذ الأوتوماتيكية. جميع الحقوق محفوظة.</p>
+<section class="py-5 text-center">
+    <div class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 border border-warning rounded-5 p-5 bg-tarfa-dark shadow-lg">
+                <h2 class="fw-bold text-white mb-3" data-key="cta_about_title">هل أنت جاهز لتحديث مدخلك؟</h2>
+                <p class="text-light opacity-75 mb-4 lh-lg" data-key="cta_about_desc">اجعل حياتك أسهل وأكثر أماناً مع حلول "طرفة". تواصل معنا اليوم للحصول على استشارة مجانية واكتشف كيف يمكننا تحويل بيتك أو منشأتك إلى تحفة تكنولوجية.</p>
+                <a href="tel:+966581986848" class="btn btn-tarfa btn-lg px-5">
+                    <i class="bi bi-telephone-fill me-2"></i> <span data-key="cta_about_btn">طلب استشارة مجانية</span>
+                </a>
+            </div>
         </div>
-    </footer>
+    </div>
+</section>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./tarif.js"></script>
 </body>
 </html>
