@@ -2,11 +2,11 @@ const translations = {
     ar: {
         // Navbar
         home: "الرئيسية",
-        about: "تعريف بنا",
+        about: "من نحن",
         maintenance: "الصيانة",
-        categories: "أقسام المنتجات",
+        categories: "المنتجات",
         reviews: "اراء العملاء",
-        sources: "مصادر محركاتنا",
+        sources: "شركاء النجاح",
         lang_btn: "English",
 
         // Hero Section
@@ -85,11 +85,11 @@ best_motors_desc: "في طرفة، نضمن لك الأداء والاعتماد
     en: {
         // Navbar
         home: "Home",
-        about: "About Us",
+        about: "Who are we",
         maintenance: "Maintenance",
         categories: "Products",
         reviews: "Reviews",
-        sources: "Our Sources",
+        sources: "Success partners",
         lang_btn: "عربي",
         
 
