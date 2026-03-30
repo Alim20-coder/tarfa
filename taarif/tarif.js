@@ -36,7 +36,7 @@ const translations = {
     },
     en: {
         home: "Home",
-        about: "About Us",
+        about: "Who Are We",
         maintenance: "Maintenance",
         categories: "Products",
         reviews: "Reviews",

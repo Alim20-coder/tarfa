@@ -28,7 +28,7 @@ const translations = {
     },
     en: {
         lang_btn: "عربي",
-        home: "Home", about: "About Us", maintenance: "Maintenance",
+        home: "Home", about: "Who Are We", maintenance: "Maintenance",
         categories: "Products", reviews: "Reviews", sources: "Sources",
 
         doors_sec_title: "Doors Department",
