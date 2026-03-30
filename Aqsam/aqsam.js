@@ -1,8 +1,8 @@
 const translations = {
     ar: {
         lang_btn: "English",
-        home: "الرئيسية", about: "تعريف بنا", maintenance: "الصيانة",
-        categories: "أقسام المنتجات", reviews: "اراء العملاء", sources: "مصادر محركاتنا",
+        home: "الرئيسية", about: "من نحن", maintenance: "الصيانة",
+        categories: "المنتجات", reviews: "اراء العملاء", sources: "مصادر محركاتنا",
         
         doors_sec_title: "قسم الأبواب",
         doors_sec_desc: "حلول مخصصة للمنشآت التجارية والصناعية والسكنية",

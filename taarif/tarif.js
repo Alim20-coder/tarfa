@@ -1,9 +1,9 @@
 const translations = {
     ar: {
         home: "الرئيسية",
-        about: "تعريف بنا",
+        about: "من نحن",
         maintenance: "الصيانة",
-        categories: "أقسام المنتجات",
+        categories: " المنتجات",
         reviews: "اراء العملاء",
         sources: "مصادر محركاتنا",
         lang_btn: "English",
